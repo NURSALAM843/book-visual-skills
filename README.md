@@ -5,13 +5,13 @@ Kumpulan **28 Agent Skills** untuk mengubah foto sampul atau halaman buku menjad
 ## Cara Install (via npm / npx)
 
 ```bash
-npx skills add USERNAME/book-visual-skills
+npx skills add NURSALAM843/book-visual-skills
 ```
 
 Install 1 skill tertentu:
 
 ```bash
-npx skills add USERNAME/book-visual-skills --skill book-mindmap
+npx skills add NURSALAM843/book-visual-skills --skill book-mindmap
 ```
 
 ## Daftar 28 Skill
